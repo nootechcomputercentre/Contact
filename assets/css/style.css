@@ -42,6 +42,28 @@
     }
     .brand-name { font: 700 15px Orbitron, sans-serif; letter-spacing: .08em; }
     .brand-name small { display: block; margin-top: 5px; color: var(--cyan); font: 600 9px Rajdhani,sans-serif; letter-spacing: .22em; }
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+}
+
+.brand-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
     .back-link { color: var(--muted); font-weight: 700; letter-spacing: .06em; transition: color .2s; }
     .back-link:hover { color: var(--cyan); }
     .hero { padding: 76px 0 42px; text-align: center; }
