@@ -35,7 +35,7 @@
     }
     .brand { display: flex; align-items: center; gap: 12px; }
     .brand-icon {
-      width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px;
+      width: 20px; height: 20px; display: grid; place-items: center; border-radius: 8px;
       border: 1px solid rgba(85,220,255,.4); color: var(--cyan);
       background: linear-gradient(145deg, rgba(85,220,255,.17), rgba(109,141,255,.08));
       box-shadow: 0 0 28px rgba(85,220,255,.12); font: 800 15px Orbitron, sans-serif;
